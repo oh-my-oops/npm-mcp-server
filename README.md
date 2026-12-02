@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="128" alt="npm-mcp-server"></p>
+
 # Nginx Proxy Manager MCP Server
 
 MCP (Model Context Protocol) server for managing Nginx Proxy Manager through AI assistants like Claude.

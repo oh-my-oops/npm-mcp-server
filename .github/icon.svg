@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- npm-mcp-server: one request in, routed to three hosts — a reverse proxy. Original artwork. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2236"/><stop offset="1" stop-color="#0f1320"/>
+    </linearGradient>
+    <linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="96" y1="0" x2="382" y2="0">
+      <stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#ln)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 256h120"/>
+    <path d="M216 256c50 0 60-100 120-100h46"/>
+    <path d="M216 256h166"/>
+    <path d="M216 256c50 0 60 100 120 100h46"/>
+  </g>
+  <circle cx="216" cy="256" r="34" fill="#f1f3f9"/>
+  <circle cx="216" cy="256" r="13" fill="#0f1320"/>
+  <g fill="#22d3ee">
+    <rect x="384" y="134" width="44" height="44" rx="12"/>
+    <rect x="384" y="234" width="44" height="44" rx="12"/>
+    <rect x="384" y="334" width="44" height="44" rx="12"/>
+  </g>
+  <circle cx="96" cy="256" r="18" fill="#34d399"/>
+</svg>
